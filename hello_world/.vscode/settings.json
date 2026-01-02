@@ -14,5 +14,6 @@
     "cmake.configureOnOpen": false,
     "cmake.enableAutomaticKitScan": false,
     "C_Cpp.default.compilerPath": "c:\\Users\\Aditya\\Desktop\\ZephyrTraining\\zephyrproject\\zephyr-sdk-0.17.4\\arm-zephyr-eabi\\bin\\arm-zephyr-eabi-gcc",
-    "C_Cpp.default.compileCommands": "${workspaceFolder}\\build\\primary\\compile_commands.json"
+    "C_Cpp.default.compileCommands": "${workspaceFolder}\\build\\primary\\compile_commands.json",
+    "ac6-zazu.projectPath": "c:\\Users\\Aditya\\Desktop\\ZephyrTraining\\zephyrproject\\zephyrproject\\hello_world"
 }

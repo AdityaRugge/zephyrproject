@@ -1,0 +1,7 @@
+"cmsis":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/hal/cmsis":"${ZEPHYR_CMSIS_CMAKE_DIR}"
+"cmsis-dsp":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/lib/cmsis-dsp":"${ZEPHYR_CMSIS_DSP_CMAKE_DIR}"
+"cmsis_6":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/hal/cmsis_6":"${ZEPHYR_CMSIS_6_CMAKE_DIR}"
+"hal_stm32":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/hal/stm32":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/hal/stm32"
+"percepio":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/debug/percepio":"${ZEPHYR_PERCEPIO_CMAKE_DIR}"
+"picolibc":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/lib/picolibc":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/lib/picolibc"
+"segger":"C:/Users/Aditya/Desktop/ZephyrTraining/zephyrproject/zephyrproject/deps/modules/debug/segger":"${ZEPHYR_SEGGER_CMAKE_DIR}"

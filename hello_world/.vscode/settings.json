@@ -1,0 +1,18 @@
+{
+    "zephyr-workbench.westWorkspace": "c:\\Users\\Aditya\\Desktop\\ZephyrTraining\\zephyrproject\\zephyrproject",
+    "zephyr-workbench.board": "stm32f746g_disco",
+    "zephyr-workbench.toolchain": "zephyr_sdk",
+    "zephyr-workbench.sdk": "c:\\Users\\Aditya\\Desktop\\ZephyrTraining\\zephyrproject\\zephyr-sdk-0.17.4",
+    "zephyr-workbench.build.pristine": "auto",
+    "zephyr-workbench.build.configurations": [
+        {
+            "name": "primary",
+            "board": "stm32f746g_disco",
+            "active": "true"
+        }
+    ],
+    "cmake.configureOnOpen": false,
+    "cmake.enableAutomaticKitScan": false,
+    "C_Cpp.default.compilerPath": "c:\\Users\\Aditya\\Desktop\\ZephyrTraining\\zephyrproject\\zephyr-sdk-0.17.4\\arm-zephyr-eabi\\bin\\arm-zephyr-eabi-gcc",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}\\build\\primary\\compile_commands.json"
+}

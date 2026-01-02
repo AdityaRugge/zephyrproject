@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Zazu",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "Run Zazu",
+            "miDebuggerServerAddress": "localhost:3333",
+            "cwd": "${workspaceRoot}",
+            "stopAtEntry": true,
+            "miDebuggerPath": "c:\\Users\\Aditya\\Desktop\\ZephyrTraining\\zephyrproject\\zephyr-sdk-0.17.4\\arm-zephyr-eabi\\bin\\arm-zephyr-eabi-gdb.exe",
+            "program": "${config:ac6-zazu.projectPath}\\build\\primary\\zephyr\\zephyr.elf",
+            "svdPath": "${config:ac6-zazu.installDir}\\templates\\STM32F746G_DISCO\\platform\\STM32F746G_DISCO.svd"
+        }
+    ]
+}

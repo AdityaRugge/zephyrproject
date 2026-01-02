@@ -1,0 +1,28 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Optional: leave more specific pinctrl or alias overrides to board BSP
+ * if you need to remap LEDs, buttons or other peripherals. This overlay
+ * keeps the console active and ensures GPIO controllers are available
+ * to the application.
+ */
+
+/* Define the orange LED (LED3) as a gpio-leds device. On many ST
+ * discovery boards the orange LED is on port D pin 13 (PD13). If your
+ * board differs, change the pin number accordingly.
+ */
+/ {
+	leds {
+		compatible = "gpio-leds";
+
+		orange_led: orange {
+			gpios = <&gpioi 3 GPIO_ACTIVE_HIGH>;
+			label = "LED_ORANGE"; 
+			//default-state = "off";
+		};
+
+	};
+
+	aliases {
+		led0 = &orange_led;
+	};
+};
+

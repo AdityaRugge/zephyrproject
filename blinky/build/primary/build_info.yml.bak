@@ -1,0 +1,5 @@
+west:
+  command: C:\Users\Aditya\.zinstaller\.venv\Scripts\west build -p always --board
+    stm32f746g_disco --build-dir C:\Users\Aditya\Desktop\ZephyrTraining\zephyrproject\zephyrproject\blinky/build/primary
+  topdir: C:\Users\Aditya\Desktop\ZephyrTraining\zephyrproject\zephyrproject
+  version: 1.5.0
